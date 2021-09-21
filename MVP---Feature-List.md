@@ -1,6 +1,6 @@
 # Create User account, Guest Demo Login
 1. Visitors/Non-users are:
-   * Directed to splash / login / sign up page
+   * Directed to login / sign up page
    * Can sign up for an account
    * `Demo` login and experience the features
 2. Logged in users are:
