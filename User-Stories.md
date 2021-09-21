@@ -28,7 +28,7 @@
          * I can edit, complete, or delete those tasks
 ## Edit a task
    * As a logged in user and the task is assigned to me or I am the project owner, I want to be able to edit a task description and name with a button
-     * When I am on the `user/:id` or `/projects/:id` page:
+     * When I am on the `/projects/:id` page:
        * I can click an edit button to make changes to the task name and description
        * I can click a complete button to mark `complete` the task
 ## Delete a task
@@ -36,3 +36,18 @@
      * When I am on the `/projects/:id`
        * I can click a delete button to delete a task
 
+# User Profile
+## View my tasks and projects
+   * As a logged in user, I want to be able to view all my current and past tasks on my profile page
+     * When I am on the `/users/:id` page:
+       * I can view current and past tasks
+         * I can edit, complete, or delete those tasks
+## Edit a task
+   * As a logged in user and the task is assigned to me or I am the project owner, I want to be able to edit a task description and name with a button
+     * When I am on the `/projects/:id` page:
+       * I can click an edit button to make changes to the task name and description
+       * I can click a complete button to mark `complete` the task
+## Delete a task
+   * As a logged in user and owner of a project, I want to be able to delete a task
+     * When I am on the `/projects/:id`
+       * I can click a delete button to delete a task
