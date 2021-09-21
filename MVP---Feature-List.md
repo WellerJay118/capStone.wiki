@@ -22,15 +22,15 @@
    * Edit the status of their task, such as `In progress` or `complete`
    * Project owners can delete a task
 
+# User profile
+1. Logged in users can:
+   * View their projects, tasks, and teams
+   * Edit their information (Login credentials)
+   * Do CRUD functionality for `Projects`, `Tasks`, and `Teams`.
+
 # Teams
 1. Logged in users can:
    * After creating a project, create a team for that project
    * View the team for that project
    * Add and remove members of the team
    * Delete the team
-
-# User profile
-1. Logged in users can:
-   * View their projects, tasks, and teams
-   * Edit their information (Login credentials)
-   * Do CRUD functionality for `Projects`, `Tasks`, and `Teams`.
