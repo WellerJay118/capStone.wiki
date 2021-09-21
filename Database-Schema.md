@@ -1,1 +1,1 @@
-![Database Schema](https://jw-capstone-bucket.s3.us-east-2.amazonaws.com/LnL+_+HoneyDew.png)
+![Database Schema](https://jw-capstone-bucket.s3.us-east-2.amazonaws.com/LnL+_+HoneyDew+(1).png)
