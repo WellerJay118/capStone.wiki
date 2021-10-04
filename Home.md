@@ -1,1 +1,1 @@
-Welcome to the capStone wiki!
+Welcome to the LnL wiki!
